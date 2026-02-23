@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.typekit.net/kkq5ysn.css">
+    <title>Document</title>
+    <style>
+
+        body {
+            position: relative;
+            width: 100%;
+            text-align: center;
+            cursor: url('/Images/worm.gif'), default;
+
+        }
+
+        .applebg1 {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 200%;
+        z-index: -1;
+        }
+
+        .hyperlink1 {
+            position: absolute;
+            width: 250px;
+            margin-left: -450px;
+            margin-top: -350px;
+            z-index: 1;
+
+        }
+
+        .hyperlink2 {
+            position: absolute;
+            width: 300px;
+            margin-left: -250px;
+            margin-top: -150px;
+            z-index: 1;
+        }
+
+        .hyperlink1:hover{
+            transform: scale(1.15);
+            transform-origin: center;
+            transition: transform 0.5s ease-in-out;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.6));
+        }
+
+        .hyperlink2:hover{
+            transform: scale(1.15);
+            transform-origin: center;
+            transition: transform 0.5s ease-in-out;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.6));
+        }
+
+        h1{
+            font-family: "archivo-expanded", sans-serif;
+            font-weight: 900;
+            font-style: normal;
+            font-size: 100px;
+            color: rgb(255, 255, 255);
+            margin-top: 30px;
+            
+        }
+
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: white;
+            margin-left: 80px;
+            margin-right: 80px;
+            margin-top: 60px;
+            line-height: 30px;
+            text-align: left;
+            
+        }
+
+        .card {
+            position: relative;
+            height: 300px;
+            width: 600px;
+            border-style: solid;
+            border-width: 3px;
+            border-color: white;
+            border-radius: 40px;
+            
+            overflow: hidden;
+            margin-left: 150px;
+            margin-top: 100px;
+        }
+
+        .info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            top: 0;
+            color: white;
+            background: rgba(42, 85, 192, 0.9);
+            transform: translateX(100%);
+            transition: transform 0.4s ease-in-out;
+            text-align: center;
+            padding: 100px;
+            padding-top: 180px;
+            line-height: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .hyperlink:hover{
+            transform: scale(1.15);
+            transform-origin: center;
+            transition: transform 0.5s ease-in-out;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.6));
+        }
+
+        .hyperlink{
+            width: 200px;
+            position: absolute;
+            top: 180px;
+            left: 60px;
+            rotate: -30deg;
+            z-index: 1;
+        }
+
+        button{
+            background-color: white;
+            border-radius: 40px;
+            border-color: rgb(0, 94, 255);
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            font-family: archivo-expanded, sans-serif;
+            font-weight: 100;
+            font-size: 16px;
+            color: rgb(0, 94, 255);
+            cursor: pointer;
+            margin-left: -85%;
+            margin-top: 5%;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>HYPERLINKS</h1>
+
+    
+
+
+    <img src="./Images/applebg1.png" alt="applebg1" class="applebg1">
+
+    <img src="./Images/hyperlink-sticker.png" alt="hyperlink" class="hyperlink">
+
+    <div class="card">
+        <div class="card-main">
+            
+           
+            <p>One pain point I have with hyperlinks is when they open up the link in the same page, especially when I need to navigate between the original page and new link. I also get frustrated when they are disguised within large text blocks with no clear distinction.</p>
+        </div>
+
+       
+        
+    </div>
+
+    <img src="./Images/hyperlinkpic1.jpeg" alt="hyperlink1" class="hyperlink1">
+
+        <img src="./Images/hyperlinkpic2.jpeg" alt="hyperlink2" class="hyperlink2">
+
+    <a href="index.html">
+
+    <button>Back</button>
+    </a>
+
+</body>
+</html>
